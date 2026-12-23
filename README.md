@@ -22,12 +22,3 @@
 | `yygh-vue-demo/vue-admin-template-test/` | Vue 管理后台 |
 | `deploy/` | 本地演示脚本和验证脚本 |
 
-## 本地使用
-
-用 JDK 8，在根目录运行 `mvn -DskipTests package` 构建 Java 模块。前端依赖与启动命令见两个前端目录的 `package.json`。
-
-原演示脚本依赖本机数据库、工具和配置，换机器时需要单独准备。运行之前配置隔离的 MySQL、MongoDB、Redis、RabbitMQ 和 Nacos 实例，通过环境变量提供 `HOSPITAL_DEMO_MYSQL_PASSWORD`、`HOSPITAL_DEMO_JWT_SECRET` 等本地凭据。JWT 签名密钥须为新的 Base64 编码密钥，并由参与令牌校验的服务共享。
-
-项目用于预约业务演示，使用合成数据。当前院端、门户和消息队列之间的故障补偿需要继续完善。
-
-上游来源：[huang-hanson/Hospital](https://github.com/huang-hanson/Hospital)。
