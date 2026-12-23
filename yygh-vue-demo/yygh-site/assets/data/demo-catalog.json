@@ -1,0 +1,8 @@
+[
+  {"code":"DEMO_INTERNAL","name":"全科演示门诊","group":"综合门诊","intro":"体验初诊咨询、就诊人建档和普通门诊预约流程。","location":"演示门诊楼一层 A 区","doctors":[{"name":"演示医生","title":"演示医师","skill":"初诊问询、健康档案与普通门诊流程演示。","amount":10},{"name":"林知远（演示）","title":"副主任医师","skill":"家庭健康管理、复诊随访流程演示。","amount":20}]},
+  {"code":"DEMO_MEDICINE","name":"内科演示门诊","group":"内科门诊","intro":"展示普通内科与专科门诊的预约选择。","location":"演示门诊楼二层 B 区","doctors":[{"name":"陈予安（演示）","title":"主任医师","skill":"呼吸、消化系统常见症状就诊流程演示。","amount":40},{"name":"周明远（演示）","title":"主治医师","skill":"内科复诊与慢病随访流程演示。","amount":25}]},
+  {"code":"DEMO_SURGERY","name":"外科演示门诊","group":"外科门诊","intro":"体验外科初诊、复诊及不同职称医生的号源选择。","location":"演示门诊楼二层 C 区","doctors":[{"name":"许景行（演示）","title":"主任医师","skill":"普外科初诊和检查咨询流程演示。","amount":40},{"name":"沈亦川（演示）","title":"主治医师","skill":"外科复诊与术后随访预约流程演示。","amount":25}]},
+  {"code":"DEMO_PEDIATRICS","name":"儿科演示门诊","group":"专科门诊","intro":"展示儿童门诊预约与联系人信息填写。","location":"演示门诊楼一层 D 区","doctors":[{"name":"苏念（演示）","title":"副主任医师","skill":"儿童普通门诊与成长随访流程演示。","amount":30},{"name":"唐知夏（演示）","title":"主治医师","skill":"儿童复诊、监护人联系信息流程演示。","amount":20}]},
+  {"code":"DEMO_DENTAL","name":"口腔演示门诊","group":"专科门诊","intro":"展示口腔检查、复诊等不同门诊时段。","location":"演示门诊楼三层 E 区","doctors":[{"name":"顾清和（演示）","title":"副主任医师","skill":"口腔检查与牙齿保健咨询流程演示。","amount":30},{"name":"叶初（演示）","title":"主治医师","skill":"口腔复诊与预约时段选择演示。","amount":20}]},
+  {"code":"DEMO_EYE","name":"眼科演示门诊","group":"专科门诊","intro":"体验眼科初诊及复诊挂号流程。","location":"演示门诊楼三层 F 区","doctors":[{"name":"陆星河（演示）","title":"主任医师","skill":"眼科初诊与视力检查预约流程演示。","amount":40},{"name":"温予宁（演示）","title":"主治医师","skill":"眼科复诊与用眼健康咨询流程演示。","amount":20}]}
+]

@@ -1,0 +1,2 @@
+<template><footer class="footer-container"><div class="wrapper"><span>Hospital 本地学习演示 · 不提供真实挂号或医疗服务</span><div class="right"><a href="/help#contact">联系我们</a><a href="/feedback">意见反馈</a><a href="/help#agreement">演示使用说明</a><a href="/help#privacy">数据与隐私说明</a></div></div></footer></template>
+<style scoped>.right { display:flex; gap:18px; } .wrapper { color:#8597a8; font-size:12px; } a { color:#607f9b; }</style>

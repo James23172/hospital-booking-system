@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.hanson.yygh</groupId>
+    <artifactId>hospital-booking-build</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>yygh-parent</module>
+        <module>yygh-parent/common</module>
+        <module>yygh-parent/common/common-util</module>
+        <module>yygh-parent/common/service-util</module>
+        <module>yygh-parent/common/rabbit-util</module>
+        <module>yygh-parent/model</module>
+        <module>yygh-parent/service-client</module>
+        <module>yygh-parent/service-client/service-cmn-client</module>
+        <module>yygh-parent/service-client/service-hosp-client</module>
+        <module>yygh-parent/service-client/service-order-client</module>
+        <module>yygh-parent/service-client/service-user-client</module>
+        <module>yygh-parent/service</module>
+        <module>yygh-parent/service/service-cmn</module>
+        <module>yygh-parent/service/service-user</module>
+        <module>yygh-parent/service/service-hosp</module>
+        <module>yygh-parent/service/service-msm</module>
+        <module>yygh-parent/service/service-order</module>
+        <module>yygh-parent/service/service-oss</module>
+        <module>yygh-parent/service/service-statistics</module>
+        <module>yygh-parent/service/service-task</module>
+        <module>yygh-parent/service-gateway</module>
+        <module>yygh-parent/hospital-manage</module>
+    </modules>
+</project>
